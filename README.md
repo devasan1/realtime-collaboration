@@ -10,3 +10,4 @@
 
 The Lexical setup is in rich text configuration (`@lexical/rich-text`).
 
+
